@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LIVE • 7 Words of Solomon – VSL</title>
+  <meta name="description" content="Watch the LIVE premiere and chat." />
+  <meta name="theme-color" content="#0f0f0f" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="LIVE • 7 Words of Solomon – VSL" />
+  <meta property="og:description" content="Watch the LIVE premiere and chat." />
+  <meta property="og:image" content="/og-image.jpg" />
+  <meta property="og:url" content="https://example.com/" />
+
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '813762527776345');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=813762527776345&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
+
+  <!-- Optimize loading of VSL player -->
+  <script>!function(i,n){i._plt=i._plt||(n&&n.timeOrigin?n.timeOrigin+n.now():Date.now())}(window,performance);</script>
+  <link rel="preload" href="https://scripts.converteai.net/d9c5e056-d5d8-4645-a530-fe5dccf9838d/players/68df070addecda07f3ca03dc/v4/player.js" as="script">
+  <link rel="preload" href="https://scripts.converteai.net/lib/js/smartplayer-wc/v4/smartplayer.js" as="script">
+  <link rel="preload" href="https://cdn.converteai.net/d9c5e056-d5d8-4645-a530-fe5dccf9838d/68df06a61897c0e539ef910f/main.m3u8" as="fetch">
+  <link rel="dns-prefetch" href="https://cdn.converteai.net">
+  <link rel="dns-prefetch" href="https://scripts.converteai.net">
+  <link rel="dns-prefetch" href="https://images.converteai.net">
+  <link rel="dns-prefetch" href="https://api.vturb.com.br">
+
+  <style>
+    :root{--bg:#0f0f0f;--panel:#181818;--text:#f1f1f1;--muted:#aaaaaa;--brand:#ff0033;--line:#2a2a2a;--subscribed:#555555}
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:sans-serif;-webkit-font-smoothing:antialiased;}
+    .container{max-width:960px;margin:0 auto;padding:12px}
+    .topbar{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:12px;padding:10px;background:rgba(15,15,15,.98);border-bottom:1px solid var(--line)}
+    .logo{display:flex;align-items:center;gap:8px;font-weight:700}
+    .logo-dot{width:16px;height:16px;border-radius:50%;background:var(--brand)}
+    .actions{margin-left:auto;display:flex;gap:14px;opacity:.9}
+    .icon{width:22px;height:22px}
+    .player-wrap{position:relative;width:100%;background:#000;border-radius:10px;overflow:hidden}
+    .ratio-16x9{padding-top:56.25%}
+    .player{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+    .video-meta{display:flex;align-items:center;gap:8px;margin-top:10px}
+    .live-badge{background:var(--brand);color:#fff;font-weight:700;font-size:12px;padding:4px 8px;border-radius:6px}
+    .views{color:var(--muted);font-size:13px}
+    h1.title{font-size:18px;margin:10px 0}
+    .channel{display:flex;align-items:center;gap:10px;margin:8px 0 12px}
+    .avatar{width:36px;height:36px;border-radius:50%;overflow:hidden;background:#333;flex:none}
+    .avatar img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+    .ch-col{display:flex;flex-direction:column}
+    .ch-name{font-weight:600;font-size:14px}
+    .ch-sub{font-size:12px;color:var(--muted)}
+    .btn-sub{margin-left:auto;background:var(--brand);color:#fff;font-weight:700;font-size:12px;padding:8px 14px;border-radius:999px;border:none;cursor:pointer;transition:background .2s ease}
+    .btn-sub:hover{background:#cc0029}
+    .btn-sub.subscribed{background:var(--subscribed);color:#ddd}
+    .tabs{display:flex;gap:12px;border-bottom:1px solid var(--line);margin-top:16px}
+    .tab{padding:10px 4px;color:var(--muted);font-weight:600}
+    .tab.active{color:#fff;border-bottom:2px solid #fff}
+    .chat{background:var(--panel);border:1px solid var(--line);border-radius:10px;max-height:420px;overflow:auto;padding:8px}
+    .msg{display:flex;gap:10px;padding:8px;border-bottom:1px solid #202020}
+    .msg:last-child{border-bottom:0}
+    .msg .avatar{width:28px;height:28px}
+    .handle{font-weight:700;font-size:12px;margin-bottom:2px}
+    .text{font-size:14px;line-height:1.35}
+    .badge{display:inline-block;background:#303030;color:#ddd;border:1px solid #3a3a3a;font-size:10px;padding:2px 6px;border-radius:4px;margin-left:6px}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo"><span class="logo-dot"></span><span>LiveStream</span></div>
+    <div class="actions"></div>
+  </header>
+
+  <main class="container">
+    <div class="player-wrap ratio-16x9" id="player-wrap">
+      <div class="player" id="player">
+        <vturb-smartplayer id="vid-68df070addecda07f3ca03dc" style="display: block; margin: 0 auto; width: 100%;"></vturb-smartplayer>
+        <script type="text/javascript">
+          var s=document.createElement("script");
+          s.src="https://scripts.converteai.net/d9c5e056-d5d8-4645-a530-fe5dccf9838d/players/68df070addecda07f3ca03dc/v4/player.js",
+          s.async=!0,document.head.appendChild(s);
+        </script>
+      </div>
+    </div>
+
+    <div class="video-meta">
+      <span class="live-badge">LIVE</span>
+      <span class="views" id="viewerCount">12,436 watching now</span>
+    </div>
+
+    <h1 class="title">The 7 Words of Solomon — Watch the LIVE Premiere</h1>
+
+    <div class="channel">
+      <div class="avatar"><img src="assets/avatars/channel.png" alt="Channel"></div>
+      <div class="ch-col">
+        <span class="ch-name">House of Wisdom</span>
+        <span class="ch-sub">1.2M subscribers</span>
+      </div>
+      <button class="btn-sub" id="subBtn" type="button">SUBSCRIBE</button>
+    </div>
+
+    <div class="tabs"><div class="tab active">Live chat</div></div>
+
+    <section class="chat" id="chat">
+      <article class="msg">
+        <div class="avatar"><img src="assets/avatars/rebecca.png" alt="Rebecca Davis"></div>
+        <div><div class="handle">Rebecca Davis <span class="badge">Pinned</span></div>
+        <div class="text">I’d heard of Solomon’s story, but never like this. I’m trying it tonight.</div></div>
+      </article>
+      <article class="msg">
+        <div class="avatar"><img src="assets/avatars/chloe.png" alt="Chloe Sanders"></div>
+        <div><div class="handle">Chloe Sanders</div>
+        <div class="text">Blessings started showing up after I prayed the way he teaches. It’s real.</div></div>
+      </article>
+      <article class="msg">
+        <div class="avatar"><img src="assets/avatars/robert.png" alt="Robert Miller"></div>
+        <div><div class="handle">Robert Miller</div>
+        <div class="text">This video showed up today… I’m sure it’s the Lord speaking to me.</div></div>
+      </article>
+      <article class="msg">
+        <div class="avatar"><img src="assets/avatars/mariah.png" alt="Mariah Daniels"></div>
+        <div><div class="handle">Mariah Daniels</div>
+        <div class="text">It felt like you described my life. I allow God to work in me. Amen.</div></div>
+      </article>
+    </section>
+  </main>
+
+  <script>
+    const viewer=document.getElementById('viewerCount');let base=12436;
+    setInterval(()=>{const d=Math.floor((Math.random()-0.48)*20);base=Math.max(300,base+d);
+    viewer.textContent=base.toLocaleString()+' watching now';},4000);
+    const subBtn=document.getElementById('subBtn');
+    subBtn.addEventListener('click',()=>{
+      if(!subBtn.classList.contains('subscribed')){
+        subBtn.textContent='SUBSCRIBED';subBtn.classList.add('subscribed');
+      } else {subBtn.textContent='SUBSCRIBE';subBtn.classList.remove('subscribed');}
+    });
+  </script>
+
+  <!-- UTM Script -->
+  <script src="https://cdn.utmify.com.br/scripts/utms/latest.js" async defer></script>
+</body>
+</html>
